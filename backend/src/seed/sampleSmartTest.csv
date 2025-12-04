@@ -1,0 +1,4 @@
+email,name,department,batch,rollNumber,score,maxScore
+alice@example.com,Alice CS,CS,2025,CS2025-001,78,100
+bob@example.com,Bob EE,EE,2025,EE2025-002,65,100
+charlie@example.com,Charlie ME,ME,2024,ME2024-003,55,100

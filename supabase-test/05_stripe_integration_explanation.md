@@ -1,0 +1,3 @@
+# LEARNLYNK — TECHNICAL TEST SECTION 5 — Stripe Checkout Integration (8–12 lines)
+
+Create a Stripe Checkout session for the application fee, store a payment_request record, handle the Stripe webhook to update payment status, and advance the application stage. Use the Stripe SDK to generate a checkout URL with the application_id metadata, write a pending payment_request row, then expose a webhook endpoint that verifies the event signature, updates the payment_request to paid and sets the application stage to 'payment_received'. Finally, refresh the client UI or send a realtime event to reflect the update.

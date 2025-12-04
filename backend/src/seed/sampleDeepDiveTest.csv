@@ -1,0 +1,4 @@
+email,name,department,batch,rollNumber,score,maxScore,recommendationTags
+alice@example.com,Alice CS,CS,2025,CS2025-001,85,100,backend;algorithms
+bob@example.com,Bob EE,EE,2025,EE2025-002,72,100,embedded;hardware
+charlie@example.com,Charlie ME,ME,2024,ME2024-003,68,100,mechanical;cad
